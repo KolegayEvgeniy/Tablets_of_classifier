@@ -9,7 +9,7 @@ __pycache__/
 *.pyd
 
 # Jupyter notebooks for cpu
-Tablet_of_classifier_cpu.ipynb
+
 
 # Модели и большие файлы
 *.pt
